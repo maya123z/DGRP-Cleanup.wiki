@@ -9,4 +9,4 @@ This program runs on R. I'd recommend also installing RStudio, which provides a 
 **Step 2: Install the DGRP Package**
 
 First, open the RStudio program. In the Console, type the following:
-    install.packages("dev.tools")
+    `install.packages("dev.tools")`
