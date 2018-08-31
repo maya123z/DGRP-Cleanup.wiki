@@ -2,6 +2,8 @@ Welcome to the DGRP-Cleanup wiki!
 
 I created the DGRP-Cleanup package so that Drosophila scientists without a programming background can still make use of the powerful GWAS tools provided by the DGRP. While the website performs the primary analysis for you, it can still be difficult to parse the results that it outputs. This wiki serves as a foolproof guide for scientists to use the DGRP package regardless of their experience level with R.
 
+NOTE: This is my very first R package, so if you have any suggestions for improvement, please don't hesitate to contact me using the Issues tab!
+
 **Step 1: Install R**
 
 This program runs on R. I'd recommend also installing RStudio, which provides a nicer user interface. Click [here](https://courses.edx.org/courses/UTAustinX/UT.7.01x/3T2014/56c5437b88fa43cf828bff5371c6a924/) for instructions on how to install both these programs on your computer.
