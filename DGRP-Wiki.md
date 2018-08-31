@@ -9,5 +9,17 @@ This program runs on R. I'd recommend also installing RStudio, which provides a 
 **Step 2: Install the DGRP Package**
 
 First, open the RStudio program. In the Console, type the following:
-     install.packages("dev.tools")
-This will install another package that you need to access GitHub.
+
+`install.packages("devtools")`
+
+This will install another package that you need to access GitHub. Once the package is installed you need to load it:
+
+`library(devtools)`
+
+Finally, use the following command to install the DGRP package:
+
+`install_github("maya123z/DGRP")`
+
+To begin using the package, just load it with this command:
+
+`library(DGRP)`
