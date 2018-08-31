@@ -6,6 +6,8 @@ I created the DGRP package so that Drosophila scientists without a programming b
 
 This program runs on R. I'd recommend also installing RStudio, which provides a nicer user interface. Click [here](https://courses.edx.org/courses/UTAustinX/UT.7.01x/3T2014/56c5437b88fa43cf828bff5371c6a924/) for instructions on how to install both these programs on your computer.
 
+If you're completely new to R, I'd recommend using free courses such as [DataCamp's Introduction to R](https://www.datacamp.com/courses/free-introduction-to-r) to get a handle on the basics. You definitely don't need to be an R expert to use this package, but it helps to have a basic understanding of syntax and usage.
+
 **Step 2: Install the DGRP Package**
 
 First, open the RStudio program. In the Console, type the following:
@@ -23,3 +25,9 @@ Finally, use the following command to install the DGRP package:
 To begin using the package, just load it with this command:
 
 `library(DGRP)`
+
+**Step 3: Load Your Data**
+
+The [DGRP tool](http://dgrp2.gnets.ncsu.edu/) allows you to run GWAS by simply uploading your phenotypic data to their website. A few minutes later, they'll send you an email with a link to your results.
+
+[in progress--more coming soon!]
